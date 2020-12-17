@@ -1,6 +1,6 @@
 # Directory Structure
 
-### Root Structure
+## Root Structure
 
 ```
 | .circleci                   # CircleCI CI config
