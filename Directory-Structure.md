@@ -52,7 +52,7 @@
     | - services/     # Services/API calls, etc...
     | - utils/        # Project utilities (constants, routes, etc...)
     | - views/        # Available views for each user roles (ports to pages/)
-    | global.scss        # Global styles
+    | global.scss     # Global styles
     | index.jsx       # Entry point for the App.
     | Login.jsx       # Login form
     | themes.scss     # Override themes for react-bootstrap
