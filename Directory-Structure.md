@@ -6,7 +6,7 @@
     | - .github/                  # GitHub config & workflows
     | - client/                   # Client workspace/project
     | - server/                   # Server workspace/project
-    | - release/                  # Compile electron output (Desktop app)
+    | - release/                  # Compiled electron output (Desktop app)
     | - docs/                     # Project docs (GH Wiki)
     | .editorconfig               # Diverse editor config (for various TEs & IDEs)
     | .eslintignore               # Ignored files for eslint linting & checks
