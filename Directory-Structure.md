@@ -54,7 +54,6 @@
     | - views/        # Available views for each user roles (ports to pages/)
     | global.scss     # Global styles
     | index.jsx       # Entry point for the App.
-    | Login.jsx       # Login form
     | themes.scss     # Override themes for react-bootstrap
 ```
 
