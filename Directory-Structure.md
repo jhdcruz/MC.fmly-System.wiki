@@ -13,7 +13,6 @@
     | .gitignore                  # Ignored files for git
     | .prettierignore             # Ignored files for prettier
     | .prettierrc                 # Prettier config for code formatting
-    | .stylelintrc                # Stylelint config for code linting
     | .travis.yml                 # Travis CI config
     | .yarnrc                     # Yarn project-specific config
     | .arkit.json                 # Arkit config for diagram generation
@@ -37,6 +36,7 @@
     | - scripts/      # Custom scripts such as running and building (w/ hot reload), and tests
     | - src/          # Main source files (every client's source code goes here)
     | .eslintrc       # Eslint configuration for code linting and rules
+    | .stylelintrc    # Stylelint config for code linting
     | jsconfig.json   # JS-specific compiler options
     | package.json    # client's specific metadata
 ```
