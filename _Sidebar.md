@@ -1,10 +1,14 @@
-- [Home](../)
-- [Specifications](../Specifications)
-- [Prerequisites](../Prerequisites)
-- [Directory Structure](../Directory-Structure)
-- [Development](../Development)
-  - [Environment Variables](../Development#environment-variables)
-  - [Development](../Development#development)
-  - [Deployment](../Development#deployment)
-  - [Desktop](../Development#desktop) _(Native)_
-- [License](../License)
+- [Home](./)
+- [Specifications](./Specifications)
+
+***
+
+- [Prerequisites](./Prerequisites)
+- [Directory Structure](./Directory-Structure)
+- [Development](./Development)
+  - [Deployment](./Development#Deployment)
+  - [Desktop](./Development#Desktop) _(Native)_
+
+***
+
+- [License](./License)
